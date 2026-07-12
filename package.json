@@ -1,0 +1,28 @@
+{
+  "name": "hospital-patient-registry-system",
+  "version": "1.0.0",
+  "description": "A Hospital Patient Registry System built with Node.js, Express.js, MongoDB, and Mongoose. It allows users to register patients and view patient records through a simple web interface.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "hospital",
+    "patient",
+    "registry",
+    "mongodb",
+    "mongoose",
+    "nodejs",
+    "express",
+    "healthcare"
+  ],
+  "author": "Arun Chaudhary",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.4.0",
+    "mongoose": "^9.7.3"
+  }
+}
